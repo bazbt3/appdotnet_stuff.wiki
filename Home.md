@@ -9,7 +9,7 @@ App.net was a social network. It ceased operations at 2017-03-17-06:45UTC.
 
 ## History:
 
-App.net started up in mid-August 2012 and ceased operating at 2017-03-17-06:45Z. The strengths of that network, however small individually, should be built on.  What follows is intended to provide a snapshot of what **was**. For more the dynamic updates on the successor networks, see the wikis above.
+App.net started up in mid-August 2012 and ceased operating at 2017-03-17-06:45Z. The strengths of that network, however small individually, should be built on.  What follows is intended to provide a snapshot of what **was**.  For the dynamic updates on the successor networks, see the wikis above.
 
 * [[ADN event hashtags|ADN_hashtags]] - Hashtags associated with regular events and states of mind…
 * [[ADN Post count achievements|ADN_PCA]] - badges awarded upon reaching a predetermined number of posts.
