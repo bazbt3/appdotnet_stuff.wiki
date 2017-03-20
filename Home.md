@@ -2,7 +2,7 @@
 
 App.net was a social network. It ceased operations at 2017-03-17-06:45UTC.
 
-## Links to my versions of its successors' wikis:
+## Links to my wikis for its successors:
 * [10centuries.org Wiki](https://github.com/bazbt3/10cv4_stuff/wiki) - a complete social and media site for those who like integrations without fragmentation.
 * [pnut.io Wiki](https://github.com/bazbt3/pnut_io_stuff/wiki) - The spiritual successor to App.net.
 * Other services will emerge in the fullness of time, e.g. micro.blog.
