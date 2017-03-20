@@ -1,5 +1,4 @@
 ## What was App.net?
-(A bit of history):
 
 App.net was a social network.  It started up in mid-August 2012 and ceased operating at 2017-03-17-06:45Z. The strengths of that network, however small individually, are being built on by its ex-users.  What follows is intended to provide a snapshot of what **was**.  For the dynamic updates on the successor networks, see the wikis mentioned below.
 
@@ -9,9 +8,9 @@ App.net was a social network.  It started up in mid-August 2012 and ceased opera
 * [pnut.io Wiki](https://github.com/bazbt3/pnut_io_stuff/wiki) - The spiritual successor to App.net.
 * Other services will emerge in the fullness of time, e.g. micro.blog.
 
-## A proper Wiki by @tomas:
+## Other links:
 
-[http://snipergirl.com/adnusers/index.php?title=Main_Page](http://snipergirl.com/adnusers/index.php?title=Main_Page)
+* [A proper Wiki by @tomas](http://snipergirl.com/adnusers/index.php?title=Main_Page) - with a list of ex-ADN users, complementary services, and more.
 
 ## App.net event and achievement hashtags:
 
