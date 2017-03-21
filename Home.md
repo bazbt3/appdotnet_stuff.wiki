@@ -30,3 +30,4 @@ Links in this material are likely to no longer be functioning.
 ---
 
 Some data taken from a 2014 version of the [App.net Wiki saved at the Internet Archive.](http://web.archive.org/web/20140621133823/http://appdotnetwiki.net/w/index.php?title=Main_Page) - thanks especially go to @kdfrawg for hosting the original.
+Some data taken from a 2015-07 version of the App.net Wiki which @charl archived.
