@@ -1,0 +1,31 @@
+''The version pushed to the site on 2014-08-09T13:55:46Z.''
+
+== General ==
+All Public Patter Rooms may have an entry on this page which links to a specific Wiki page for that room, arranged alphabetically. Further pages may be created from the individual Patter Room pages as desired, describing the room and any salient features.
+
+== General Information for Patter Room Pages ==
+It would be handy if each individual public Patter room page contained a description of the discussions that are undertaken there, and rules, if any, for those discussions. In addition, it would be helpful to identify the person responsible for the room. Other pages could also be created based on any individual patter room pages, such as book lists for a book club or recipes for a cooking club.
+
+== List of Patter Rooms with links ==
+&lt;div style=&quot;column-count:3;-moz-column-count:3;-webkit-column-count:3&quot;&gt;
+* [[ADN_Cooks|ADN Cooks]]
+* [[ADN_Vision|ADN Vision]]
+* [[ADN Wiki-workers]]
+* [[Alpha_Next|Alpha Next]]
+* [[Filmmaking]]
+* [[Firesides|Firesid.es]]
+* [[GameFriday]]
+* [[Jukebox]]
+* [[Riposte]]
+* [[TeamAppdiction]]
+* [[Teamapkdiction]]
+* [[Theme Monday]]
+* [[WorkChat]]
+&lt;/div&gt;&lt;br&gt;
+
+== List of Patter Rooms without links ==
+If you feel your room (or the room you visit frequently) deserves greater prominence please create a new page or ask for one to be created.
+
+Creating is easy: create a new page (see [[Help:Editing|Help:Editing]]), and return here to add the now blue-linked entry to the section above. Alternatively, why not visit the [[App.Net_Wiki:Community_portal|Community Portal page]] and ask one of the volunteers?
+
+Thanks!
