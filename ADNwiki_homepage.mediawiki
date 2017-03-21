@@ -1,4 +1,4 @@
-_The version pushed to the site on 2015-03-20T21:29:16Z._
+''The version pushed to the site on 2015-03-20T21:29:16Z.''
 
 [[https://app.net/ App.net]] (often called &quot;ADN&quot;) is a multi-purpose social platform with a strong and diverse user and developer ecosystem. 
 
@@ -10,7 +10,7 @@ This Wiki is serves as an App.net knowledge-base and is maintained by [[Wiki Vol
 
 A few popular pages to get you started:
 
-**[[Newbie's guide to app.net|A guide for new users]] - start here!**
+'''[[Newbie's guide to app.net|A guide for new users]] - start here!'''
 
 === A-C ===
 * [[ADNMeetUp]] - real-life meetup listings.
@@ -44,7 +44,7 @@ A few popular pages to get you started:
 === 0-9 ===
 * [[10Centuries]] - a popular blogging platform.
 
-### USEFUL PAGES:
+== USEFUL PAGES: ==
 
 * [[ADN_Initiatives|ADN Initiatives]]
 * [[ADNPrinter]] - (printer offline.)
@@ -72,7 +72,7 @@ A few popular pages to get you started:
 &lt;/div&gt;
 &lt;br&gt;
 
-**EXTERNAL LINKS**
+==EXTERNAL LINKS==
 
 * [http://patter-app.net/room.html?channel=24573 Wiki Patter Room]
 * [http://alpha.app.net/intent/follow/?user_id=@wiki Alpha Account (@wiki)]
@@ -80,7 +80,7 @@ A few popular pages to get you started:
 
 Please see the [[App.Net_Wiki:Current_events|Current Events page]] for more detail.
 
-**Weekly events**
+==Weekly events==
 
 |
 |-
