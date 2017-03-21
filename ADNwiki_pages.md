@@ -44,7 +44,7 @@ List of all Appdotnetwiki pages, as captured on 2015-07-05.
 * User talk:Infodriveway
 * User talk:Sham
 
-App.### net Wiki Pages:
+### App.net Wiki Pages:
 * Pages that need work
 * App.Net Wiki:About
 * App.Net Wiki:Bureaucrats
@@ -54,7 +54,7 @@ App.### net Wiki Pages:
 * App.Net Wiki:Privacy policy
 * App.Net Wiki talk:Current events
 
-Files:
+### Files:
 * File:180.png
 * File:2015-01-01 08 31 08-Netstomp - Winter 2014 LAN - Firefox Developer Edition.png
 * File:248lfzoxu.png
