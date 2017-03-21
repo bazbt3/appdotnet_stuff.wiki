@@ -1,0 +1,42 @@
+''The version pushed to the site on 2014-08-28T04:05:30Z.''
+
+Here are resources to help new users - podcasts, articles and more.
+
+To get an excellent overview of the service ideal for new users, check out the now retired [[bupk.es]] site by user [https://app.net/po @po]. There's info on threads, messaging, video and photo sharing, and more!
+
+== Podcasts ==
+'''ADN Views Podcast'''
+
+If you're new to app.net start off with this [http://bli.ms/10452 16 minute podcast] from [https://app.net/eyes @eyes].
+Then, check out [http://bli.ms/u/adnviews/rss these podcasts] which are by the same user. There's also a website that is linked with these podcasts, which can be found at [http://www.adnviews.com/ adnviews.com].
+
+'''Discover ADN'''
+
+Jason Irwin [https://alpha.app.net/matigo @matigo] created the [[Discover_ADN|Discover ADN]] podcast - &quot;a short podcast dedicated to learning more about the interesting people that populate our timelines.&quot;  Want to be on the show? Just let him know!
+
+== Articles and Blogs ==
+'''The Official ADN Staff Blog'''
+
+App.net itself has a blog, which you can find [http://blog.app.net/ here]. The ADN staff regularly update the blog with news, updates for developers and more. This is a great place to find out what the staff are enjoying or hear about the latest news.
+
+'''Aya.io ADN Summary'''
+An excellent summary of App.Net written by user [https://alpha.app.net/ericd @ericd] that sums up what ADN is, some of the best features and apps that Eric uses. Find the English translation at [http://aya.io/blog/english/appdotnet/ this link]. The French original is [http://aya.io/blog/appdotnet/ here].
+
+== Client Resources ==
+'''Official App.Net Client Directory'''
+
+App.net itself has a [https://directory.app.net/ directory] of clients and other services that you can use with your ADN account. 
+
+'''The App.Net Client Comparison'''
+
+One very useful resource that [https://app.net/chemiker @chemiker] and [https://app.net/nkh @nhk] have created is the [http://adncc.nigma.de/ App.Net Client Comparison]. This is a great way to find a client that will suit your needs - you can filter by platform, the ability to add multiple accounts, the ability to edit your profile, external service integration and things such as Twitter crossposting.
+
+== Resources ==
+'''TreeView Thread Viewer'''
+
+Threads on App.net can sometimes be confusing for the new user, so user [https://alpha.app.net/simon_w @simon_w] has created [http://treeview.us/ TreeView]. This allows you to see which user replied to which post, and allows you to see how threads develop in a more user-friendly way. There's also a bookmarklet which you can use on the Alpha service to quickly see the thread in TreeView.
+
+== Hashtags == 
+A few hashtags have been set up to help new users find their feet: 
+* [http://alpha.app.net/hashtags/new2adn #new2adn] - A way to introduce yourself but also a way to ask questions of the community. 
+* [http://alpha.app.net/hashtags/new2adntip #new2adntip] - Tips from experienced members for new users.
