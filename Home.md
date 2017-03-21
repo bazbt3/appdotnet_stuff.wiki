@@ -1,6 +1,6 @@
 ## What was App.net?
 
-App.net was a social network.  It started up in mid-August 2012 and ceased operating at 2017-03-17-06:45Z. The strengths of that network, however small individually, are being built on by its ex-users.  What follows is intended to provide a snapshot of what **was**.  For the dynamic updates on the successor networks, see the wikis mentioned below.
+App.net was a social network.  It started up in mid-August 2012 and ceased operating at 2017-03-17-06:45UTC. The strengths of that network, however small individually, are being built on by its ex-users.  What follows is intended to provide a snapshot of what **was**.  For the dynamic updates on the successor networks, see the wikis mentioned below.
 
 ## Links to my wikis for its successors:
 
