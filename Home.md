@@ -17,8 +17,10 @@ App.net was a social network.  It started up in mid-August 2012 and ceased opera
 * [[ADN event hashtags|ADN_hashtags]] - Hashtags associated with regular events and states of mind…
 * [[ADN Post count achievements|ADN_PCA]] - badges awarded upon reaching a predetermined number of posts.
 
-### Other App.net stuff
+### Original ADN Wiki Material
 * [[ADN Wiki Pages|ADNwiki_pages]] - as captured on 2015-07-05
+* [[ADN Wiki Homepage|ADNwiki_homepage]] - as published on 2015-03-20
+* [[ADN Wiki Volunteers|ADNwiki_volunteers]] - as published on 2014-10-12
 
 ---
 
