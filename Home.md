@@ -21,6 +21,7 @@ App.net was a social network.  It started up in mid-August 2012 and ceased opera
 * [[ADN Wiki Pages|ADNwiki_pages]] - as captured on 2015-07-05
 * [[ADN Wiki Homepage|ADNwiki_homepage]] - as published on 2015-03-20
 * [[ADN Wiki Volunteers|ADNwiki_volunteers]] - as published on 2014-10-12
+* [[ADN Wiki Newbies Guide|ADNwiki_newusers]] - as published on 2014-06-07
 
 ---
 
