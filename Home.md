@@ -8,7 +8,7 @@ App.net was a social network.  It started up in mid-August 2012 and ceased opera
 * [pnut.io Wiki](https://github.com/bazbt3/pnut_io_stuff/wiki) - The spiritual successor to App.net.
 * Other services will emerge in the fullness of time, e.g. micro.blog.
 
-## Other links:
+## Other useful links:
 
 * [A proper Wiki by @tomas](http://snipergirl.com/adnusers/index.php?title=Main_Page) - with a list of ex-ADN users, complementary services, and more.
 
@@ -16,6 +16,7 @@ App.net was a social network.  It started up in mid-August 2012 and ceased opera
 
 * [[ADN event hashtags|ADN_hashtags]] - Hashtags associated with regular events and states of mind…
 * [[ADN Post count achievements|ADN_PCA]] - badges awarded upon reaching a predetermined number of posts.
+  * [[ADN Wiki PCA Cookie Club|ADNwiki_cookieclub]] - original material as published on 2013-10-26
 
 ### Original ADN Wiki Material
 Links in this material are likely to no longer be functioning.
@@ -24,10 +25,9 @@ Links in this material are likely to no longer be functioning.
 * [[ADN Wiki Volunteers|ADNwiki_volunteers]] - as published on 2014-10-12
 * [[ADN Wiki Newbies Guide|ADNwiki_newusers]] - as published on 2014-06-07
 * [[ADN Wiki New Member Resources|ADNwiki_resources]] - as published on 2014-08-28
-* [[ADN Wiki PCA Cookie Club|ADNwiki_cookieclub]] - as published on 2013-10-26
 * [[ADN Wiki Patter Rooms|ADNwiki_patterrooms]] - as published on 2014-08-09
 
 ---
 
-Some data taken from a 2014 version of the [App.net Wiki saved at the Internet Archive.](http://web.archive.org/web/20140621133823/http://appdotnetwiki.net/w/index.php?title=Main_Page) - thanks especially go to @kdfrawg for hosting the original.
+Some data taken from a 2014 version of the [App.net Wiki saved at the Internet Archive.](http://web.archive.org/web/20140621133823/http://appdotnetwiki.net/w/index.php?title=Main_Page) - thanks especially go to @kdfrawg for hosting the original.    
 Some data taken from a 2015-07 version of the App.net Wiki which @charl archived.
