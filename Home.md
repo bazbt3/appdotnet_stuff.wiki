@@ -15,6 +15,7 @@ App.net was a social network.  It started up in mid-August 2012 and ceased opera
 ### App.net event and achievement hashtags:
 
 * [[ADN event hashtags|ADN_hashtags]] - Hashtags associated with regular events and states of mind…
+  * [[WednesdayChallenge|WednesdayChallenge]] - weekly 1-post short story writing challenge.
 * [[ADN Post count achievements|ADN_PCA]] - badges awarded upon reaching a predetermined number of posts.
   * [[ADN Wiki PCA Cookie Club|ADNwiki_cookieclub]] - original material as published on 2013-10-26
 
